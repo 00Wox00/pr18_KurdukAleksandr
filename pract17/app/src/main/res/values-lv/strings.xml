@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KriminālieMērķi</string>
+    <string name="crime_title_hint">Ievadiet nozieguma nosaukumu.</string>
+    <string name="crime_title_label">Nosaukums</string>
+    <string name="crime_details_label">Detaļas</string>
+    <string name="crime_solved_label">Atrisināts</string>
+    <string name="crime_solved_snackbar">Noziegums atrisināts!</string>
+    <string name="crime_unsolved_snackbar">Noziegums nav atrisināts!</string>
+    <string name="new_crime">Jauns Noziegums</string>
+</resources>
